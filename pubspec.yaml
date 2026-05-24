@@ -1,0 +1,37 @@
+name: omr_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  camera: ^0.11.0+2
+  opencv_dart: ^2.2.1+4
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.5
+  image: ^4.2.0
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+hooks:
+  user_defines:
+    dartcv4:
+      include_modules:
+        - core
+        - imgproc
+        - imgcodecs
+        - calib3d

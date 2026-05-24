@@ -1,0 +1,46 @@
+[  +64 ms] I/flutter (31391): === OMR PROCESSING START ===
+[        ] I/flutter (31391): Input image path:
+/data/user/0/com.example.omr_app/cache/CAP379324564372824189.jpg
+[  +71 ms] I/flutter (31391): Image loaded: 720x1280 (width x height)
+[ +139 ms] I/flutter (31391): DEBUG: Saved original photo →
+/data/user/0/com.example.omr_app/cache/omr_debug_original_1779607369839.jpg
+[  +23 ms] I/flutter (31391): Preprocessing done (grayscale + GaussianBlur + Canny)
+[  +11 ms] I/flutter (31391): Document detection: Found 56 contours after Canny
+[  +29 ms] I/flutter (31391): Document detection: Image area = 921600, minimum
+accepted document area = 46080
+[  +17 ms] I/flutter (31391):   → Rejected small 4-point contour (area=12.0 < min
+46080.0)
+[        ] I/flutter (31391):   → Rejected small 4-point contour (area=272.5 < min
+46080.0)
+[   +2 ms] I/flutter (31391): Document detection: No VALID 4-point document contour
+found (all too small or bad shape) → using FULL IMAGE as fallback
+[  +65 ms] I/flutter (31391): Perspective transform done. Warped size: 720x1280
+[   +2 ms] I/flutter (31391): Otsu thresholding applied. Threshold value chosen by
+Otsu: 94.0
+[        ] I/flutter (31391): Applying improved binarization pipeline (stronger blur +adaptive threshold + morphology)...
+[  +32 ms] I/flutter (31391): Improved binarization complete (adaptive + morphology
+applied).
+[   +5 ms] I/flutter (31391): DEBUG: Saved Otsu version     →
+/data/user/0/com.example.omr_app/cache/omr_debug_otsu_1779607370037.png
+[        ] I/flutter (31391): DEBUG: Saved Improved version →
+/data/user/0/com.example.omr_app/cache/omr_debug_improved_thresh_1779607370037.png
+[        ] I/flutter (31391): Bubble detection: Found 7 raw contours after
+thresholding
+[        ] I/flutter (31391): --- Individual bubble contour analysis (first 30) ---
+[        ] I/flutter (31391): Using relaxed filters: minSize=12, aspect 0.65-1.5
+[   +3 ms] I/flutter (31391):   Contour: w=3, h=3, ar=1.00, accepted=false
+[        ] I/flutter (31391):   Contour: w=3, h=3, ar=1.00, accepted=false
+[   +1 ms] I/flutter (31391):   Contour: w=5, h=4, ar=1.25, accepted=false
+[        ] I/flutter (31391):   Contour: w=3, h=3, ar=1.00, accepted=false
+[        ] I/flutter (31391):   Contour: w=3, h=3, ar=1.00, accepted=false
+[        ] I/flutter (31391):   Contour: w=3, h=3, ar=1.00, accepted=false
+[        ] I/flutter (31391):   Contour: w=445, h=168, ar=2.65, accepted=false
+[        ] I/flutter (31391): --- Bubble filtering summary ---
+[        ] I/flutter (31391):   - Total raw contours found: 7
+[        ] I/flutter (31391):   - Rejected (too small < 12 px): 6
+[        ] I/flutter (31391):   - Rejected (bad aspect ratio): 1
+[        ] I/flutter (31391):   - Accepted as bubbles: 0
+[  +11 ms] I/flutter (31391): DEBUG: Saved warped (perspective corrected) image →
+/data/user/0/com.example.omr_app/cache/omr_debug_warped_1779607370051.png
+[        ] I/flutter (31391): !!! FAILURE: No bubbles passed the filter !!!
+[        ] I/flutter (31391): Warped image size was: 720x1280
